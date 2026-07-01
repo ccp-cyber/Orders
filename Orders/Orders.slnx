@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="Orders.Backend/Orders.Backend.csproj" Id="cf289214-b623-440a-b742-20a57e700c38" />
+  <Project Path="Orders.Frontend/Orders.Frontend.csproj" />
+  <Project Path="Orders.Shared/Orders.Shared.csproj" Id="0d2957f0-1e17-4502-9fbe-3f429412bc1c" />
+</Solution>
